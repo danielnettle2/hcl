@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database (don’t track data)
+db.sqlite3
+
+# Virtual environment (if you have one)
+venv/
+.venv/
+
+# oTree hidden folder
+.otree/
+
+# oTree zip files
+*.otreezip
