@@ -1,0 +1,15 @@
+{% extends "global/Page.html" %}
+{% load otree %}
+
+{% block title %}Results{% endblock %}
+
+{% block content %}
+  <p>Your decided to grow: <strong>{{ my_decision_label }}</strong>.</p>
+  <p>The other player decided to grow: <strong>{{ other_decision_label }}</strong>.</p>
+
+  <hr>
+
+  <p>Your payoff this round was: <strong>{{ round_payoff }}</strong>.</p>
+  <p>Your accumulated total so far: <strong>{{ cumulative_session }}</strong>.</p> 
+  {% next_button %}
+{% endblock %}

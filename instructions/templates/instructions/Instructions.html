@@ -1,0 +1,26 @@
+{% extends "global/Page.html" %}
+{% load otree %}
+
+{% block title %}Instructions{% endblock %}
+
+{% block content %}
+
+<p>You are going to play a game for multiple rounds, with other people who are also playing live.</p>
+
+<p>You are a farmer. In each round, you will be paired up with another player who is also a farmer. The other players are all in the same live session and are receiving exactly the same instructions and information as you are. Your partner is drawn at random each time. Therefore it will usually not be the same person from round to round. </p>
+
+<p>All players will be assigned a colour, yellow or green. You will keep the same colour for the whole game. You will be told your colour soon. </p>
+
+<p>In each round, you have to decide whether to grow <strong>grapes</strong> or </strong>potatoes</strong>.</p>
+
+<p>If you and your partner both grow the same crop, both of you get <strong>0</strong> points (nothing).</p> 
+
+<p>If one of you grows grapes and the other one grows potatoes, then the one growing grapes gets <strong>75</strong> points, and the one growing potatoes gets <strong>25</strong> points. </p>
+
+<p> At the end of the game, your accumulated points will be converted into a cash bonus. </p>
+
+<p>Now check your understanding of the rules.</p>
+
+{{ formfields }}
+{{ next_button }}
+{{ endblock }}

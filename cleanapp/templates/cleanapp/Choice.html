@@ -1,0 +1,36 @@
+{% extends "global/Page.html" %}
+{% block title %}Round {{ player.round_number }}{% endblock %}
+
+{% block content %}
+
+  <p>Your colour is: <b>{{ player.color }}</b></p>
+
+{% if show_avgs %}
+  <div class="card">
+    <p>In the last round, <strong>{{ my_color }}</strong> players:</p>
+    <ul>
+      <li>
+        Who grew grapes had an average payoff of:
+        {% if n_prev_grapes > 0 %}
+          <strong>{{ avg_prev_grapes }}</strong>. 
+        {% else %}
+          <em>no data</em>
+        {% endif %}
+      </li>
+      <li>
+        Who grew potatoes had an average payoff of:
+        {% if n_prev_potatoes > 0 %}
+          <strong>{{ avg_prev_potatoes }}</strong>. 
+        {% else %}
+          <em>no data</em>
+        {% endif %}
+      </li>
+    </ul>
+  </div>
+{% endif %}
+
+  <p>Time to make your choice. </p>
+
+  {{ formfields }}
+  <button class="otree-btn-next btn btn-primary">Continue</button>
+{% endblock %}
